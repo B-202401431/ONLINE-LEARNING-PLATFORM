@@ -1,7 +1,7 @@
 INSERT INTO administrator (admin_id, name, email, phone, password) VALUES
-(1, 'Chandan', 'chandan@gmail.com', '9825785766', 'chandan@1'),
-(2, 'Nirav', 'nirav@gmail.com', '9835785766', 'nirav@2'),
-(3, 'Jenish', 'jenish@gmail.com', '9825085755', 'jenish@3');
+(1, 'Demo administrator 1', 'administrator1@example.invalid', NULL, '!disabled-demo-account!'),
+(2, 'Demo administrator 2', 'administrator2@example.invalid', NULL, '!disabled-demo-account!'),
+(3, 'Demo administrator 3', 'administrator3@example.invalid', NULL, '!disabled-demo-account!');
 
 
 INSERT INTO category (category_id, category_name, type) VALUES
@@ -19,37 +19,37 @@ INSERT INTO subscription (subscription_id, plan_type, duration) VALUES
 
 
 INSERT INTO student (student_id, name, email, password, phone, profile_details, subscription_date, subscription_id) VALUES
-(101, 'Ravi Patel', 'ravi@gmail.com', 'pass101', '9100000001', 'Interested in programming', '2026-01-05', 1),
-(102, 'Neha Shah', 'neha@gmail.com', 'pass102', '9100000002', 'Interested in design', '2026-01-12', 2),
-(103, 'Amit Joshi', 'amit@gmail.com', 'pass103', '9100000003', 'Learns data science', '2026-01-20', 3),
-(104, 'Priya Mehta', 'priya@gmail.com', 'pass104', '9100000004', 'Business learner', '2026-02-02', 2),
-(105, 'Karan Singh', 'karan@gmail.com', 'pass105', '9100000005', 'Wants job ready skills', '2026-02-10', 4),
-(106, 'Isha Desai', 'isha@gmail.com', 'pass106', '9100000006', 'Frontend learner', '2026-02-14', 1),
-(107, 'Vikas Kumar', 'vikas@gmail.com', 'pass107', '9100000007', 'ML enthusiast', '2026-02-18', 3),
-(108, 'Pooja Nair', 'pooja@gmail.com', 'pass108', '9100000008', 'UI/UX interest', '2026-02-25', 2),
-(109, 'Rohan Verma', 'rohan@gmail.com', 'pass109', '9100000009', 'C++ practice', '2026-03-01', 1),
-(110, 'Anjali Roy', 'anjali@gmail.com', 'pass110', '9100000010', 'Analytics learner', '2026-03-04', 3),
-(111, 'Suresh Yadav', 'suresh@gmail.com', 'pass111', '9100000011', 'Backend developer track', '2026-03-06', 4),
-(112, 'Meera Iyer', 'meera@gmail.com', 'pass112', '9100000012', 'Product design', '2026-03-10', 2),
-(113, 'Nitin Arora', 'nitin@gmail.com', 'pass113', '9100000013', 'Startup interest', '2026-03-12', 1),
-(114, 'Kavya Rao', 'kavya@gmail.com', 'pass114', '9100000014', 'Data analytics', '2026-03-15', 3),
-(115, 'Harsh Jain', 'harsh@gmail.com', 'pass115', '9100000015', 'Programming basics', '2026-03-17', 1),
-(116, 'Simran Gill', 'simran@gmail.com', 'pass116', '9100000016', 'Creative learner', '2026-03-21', 2),
-(117, 'Dev Malhotra', 'dev@gmail.com', 'pass117', '9100000017', 'Business growth', '2026-03-23', 4),
-(118, 'Tanvi Bhatt', 'tanvi@gmail.com', 'pass118', '9100000018', 'Python and ML', '2026-03-26', 3),
-(119, 'Arjun Soni', 'arjun@gmail.com', 'pass119', '9100000019', 'Design systems', '2026-03-29', 2),
-(120, 'Ritika Das', 'ritika@gmail.com', 'pass120', '9100000020', 'Wants mixed learning', '2026-04-01', 4);
+(101, 'Demo student 101', 'student101@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-01-05', 1),
+(102, 'Demo student 102', 'student102@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-01-12', 2),
+(103, 'Demo student 103', 'student103@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-01-20', 3),
+(104, 'Demo student 104', 'student104@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-02-02', 2),
+(105, 'Demo student 105', 'student105@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-02-10', 4),
+(106, 'Demo student 106', 'student106@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-02-14', 1),
+(107, 'Demo student 107', 'student107@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-02-18', 3),
+(108, 'Demo student 108', 'student108@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-02-25', 2),
+(109, 'Demo student 109', 'student109@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-01', 1),
+(110, 'Demo student 110', 'student110@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-04', 3),
+(111, 'Demo student 111', 'student111@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-06', 4),
+(112, 'Demo student 112', 'student112@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-10', 2),
+(113, 'Demo student 113', 'student113@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-12', 1),
+(114, 'Demo student 114', 'student114@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-15', 3),
+(115, 'Demo student 115', 'student115@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-17', 1),
+(116, 'Demo student 116', 'student116@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-21', 2),
+(117, 'Demo student 117', 'student117@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-23', 4),
+(118, 'Demo student 118', 'student118@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-26', 3),
+(119, 'Demo student 119', 'student119@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-03-29', 2),
+(120, 'Demo student 120', 'student120@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', '2026-04-01', 4);
 
 
 INSERT INTO educator (educator_id, verification_status, name, email, password, phone, bio, admin_id,salary) VALUES
-(201, 'approved', 'Dr. Arjun Rao', 'educator1@gmail.com', 'ed201', '9200000001', 'Programming expert', 1,75000),
-(202, 'approved', 'Ms. Sneha Kapoor', 'educator2@gmail.com', 'ed202', '9200000002', 'Python and Java instructor', 1,85000),
-(203, 'approved', 'Mr. Vivek Sharma', 'educator3@gmail.com', 'ed203', '9200000003', 'Data science mentor', 2,90000),
-(204, 'approved', 'Dr. Ritu Verma', 'educator4@gmail.com', 'ed204', '9200000004', 'Machine learning trainer', 2,60000),
-(205, 'pending', 'Ms. Pooja Sen', 'educator5@gmail.com', 'ed205', '9200000005', 'UI/UX designer', NULL,70000),
-(206, 'approved', 'Mr. Nikhil Das', 'educator6@gmail.com', 'ed206', '9200000006', 'Graphic design specialist', 3,65000),
-(207, 'approved', 'Dr. Manish Gupta', 'educator7@gmail.com', 'ed207', '9200000007', 'Business strategy mentor', 1,87000),
-(208, 'approved', 'Ms. Rhea Thomas', 'educator8@gmail.com', 'ed208', '9200000008', 'Marketing and startup coach', 2,79000);
+(201, 'approved', 'Demo educator 201', 'educator201@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 1, 75000),
+(202, 'approved', 'Demo educator 202', 'educator202@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 1, 85000),
+(203, 'approved', 'Demo educator 203', 'educator203@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 2, 90000),
+(204, 'approved', 'Demo educator 204', 'educator204@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 2, 60000),
+(205, 'pending', 'Demo educator 205', 'educator205@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', NULL, 70000),
+(206, 'approved', 'Demo educator 206', 'educator206@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 3, 65000),
+(207, 'approved', 'Demo educator 207', 'educator207@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 1, 87000),
+(208, 'approved', 'Demo educator 208', 'educator208@example.invalid', '!disabled-demo-account!', NULL, 'Synthetic demonstration profile', 2, 79000);
 
 
 INSERT INTO course (course_id, number_of_lectures, duration, title, description, price, category_id, admin_id) VALUES

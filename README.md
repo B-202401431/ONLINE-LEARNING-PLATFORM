@@ -4,6 +4,8 @@ A comprehensive PostgreSQL database project that models an online learning platf
 
 ---
 
+![Database CI](https://github.com/B-202401431/ONLINE-LEARNING-PLATFORM/actions/workflows/database-ci.yml/badge.svg)
+
 ## 📌 Project Overview
 
 This project was developed as part of a Database Management Systems course to demonstrate the complete database development lifecycle:
@@ -185,22 +187,39 @@ ON UPDATE CASCADE
 
 ---
 
-## 📁 Project Structure
+## Project structure
 
 ```text
-├── 202401431_ddl_script.txt
-├── 202401431_entity_relationship_diagram.pdf
-├── 202401431_relational_diagram.pdf
-├── 202401431_insert_script.txt
-├── 202401431_sql_select_queries.txt
-└── README.md
+sql/    Schema, anonymized fixtures, original queries, indexes, advanced analytics
+tests/  Database integrity checks
+.github/workflows/  Database CI
+docker-compose.yml  Local PostgreSQL 16 environment
 ```
 
----
+Original coursework SQL and diagram PDFs remain at the repository root. See [ER diagram](202401431_entity_relationship_diagram.pdf) and [relational schema](202401431_relational_diagram.pdf).
+
+## Quick start
+
+Requires Docker with Compose. Run from the repository root:
+
+```bash
+docker compose up -d --wait
+docker compose exec db psql -U learning -d learning
+````
+
+From a Bash shell (or WSL), execute the tests and analytics:
+
+```bash
+docker compose exec -T db psql -U learning -d learning -v ON_ERROR_STOP=1 < tests/test_database.sql
+docker compose exec -T db psql -U learning -d learning -v ON_ERROR_STOP=1 < sql/05_advanced_analytics.sql
+```
+
+The included fixtures are for demonstration only; the password fields contain disabled-account placeholders, not a production authentication implementation. Use `docker compose down` to stop; `docker compose down -v` also deletes the local database volume.
 
 ## 💻 Technologies Used
 
 - PostgreSQL
+- Docker Compose
 - SQL
 - ER Modeling
 - Relational Database Design
@@ -241,10 +260,10 @@ Through this project, I gained practical experience in:
 **Chandan Chhaganlal Luhar**
 
 B.Tech ICT with Minor in Computational Science  
-Dhirubhai Ambani University, Gandhinagar
+Academic database project
 
-📧 202401431@dau.ac.in  
-🔗 LinkedIn: linkedin.com/in/chandanluhar  
+
+
 💻 GitHub: github.com/B-202401431
 
 ---
